@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoWatch</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>💰 CryptoWatch</h1>
+        <p>Live cryptocurrency prices powered by CoinGecko API</p>
+
+        <!-- Search bar -->
+        <input type="text" id="search" placeholder="Search for a coin...">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Coin</th>
+                    <th>Price (USD)</th>
+                    <th>24h Change</th>
+                    <th>7d Trend</th>
+                </tr>
+            </thead>
+            <tbody id="crypto-table">
+                <!-- Data will load here -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
